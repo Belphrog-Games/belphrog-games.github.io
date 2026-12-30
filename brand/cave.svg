@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 600" width="1440" height="600">
+<!-- The crystal cave of launch/brand/style.png, widened. The right side keeps the sheet's own measurements (x3.2). -->
+<defs>
+<radialGradient id="g"><stop offset="0" stop-color="#ff7a00" stop-opacity=".42"/><stop offset=".5" stop-color="#c52113" stop-opacity=".2"/><stop offset="1" stop-color="#7a0c0c" stop-opacity="0"/></radialGradient>
+<linearGradient id="slab" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a81519"/><stop offset="1" stop-color="#6b0a13"/></linearGradient>
+<linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffa012"/><stop offset="1" stop-color="#f7700c"/></linearGradient>
+<linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7f0e16"/><stop offset="1" stop-color="#4a0610"/></linearGradient>
+<linearGradient id="top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b030a"/><stop offset=".15" stop-color="#2b030a" stop-opacity=".85"/><stop offset="1" stop-color="#2b030a" stop-opacity="0"/></linearGradient>
+</defs>
+<!-- quiet rock on the left, behind the words -->
+<g fill="#39040d"><path d="M0 0h150L96 150 118 270 40 420 0 470ZM250 0h150l-60 120-96 70 20-100ZM470 0h210l-30 130 40 120-90-70-70-110Z"/></g>
+<g fill="#440510"><path d="M0 60 60 0h60L70 130 86 240 0 380ZM330 0h70l-60 120-60 44ZM600 0h80l-30 130 40 120-60-96Z"/></g>
+<g transform="translate(680 34) scale(.88)">
+<ellipse cx="380" cy="400" rx="520" ry="360" fill="url(#g)"/>
+<path fill="#4f0611" d="M60-40H190L185 70 120 190 62 260 24 330-20 250 4 130ZM280-40H350L345 5 300 90 193 143 230 90ZM440-40H545L560 50 630 165 648 262 560 190 500 80Z"/>
+<path fill="url(#slab)" d="M187 30 180 95 120 192 58 258 82 190ZM338 24 315 76 255 120 193 143 262 72ZM490 68 545 118 622 172 648 262 556 196ZM678 204 716 292 764 420V545L722 440Z"/>
+<path fill="#5a0711" d="M672 125 700 186 780 260 864 300V640H764V420L678 204Z"/>
+<path fill="#8f1118" d="M780 262 864 330V470L812 372Z"/>
+<g fill="#6d0a13"><path d="M255 188 268 240 262 280 244 232ZM531 292 522 322 490 348 500 318ZM590 250 600 300 588 330 580 290Z"/></g>
+</g>
+<path fill="url(#top)" d="M0 0H1440V190H0Z"/>
+<!-- floor, all the way across -->
+<path fill="url(#floor)" d="M0 528c90-22 180-10 270-18s160 14 260 8 170-24 260-22 170 6 250 8 170-10 250-4 90 6 150-2v102H0Z"/>
+<g fill="#97141a" opacity=".75"><path d="M120 552c50-14 110-12 160-2-50 12-110 14-160 2ZM430 540c30-8 80-8 110 0-30 8-80 10-110 0ZM620 566c50-12 120-8 160 2-50 10-110 10-160-2Z"/></g>
+<path fill="#3a040e" d="M0 516 34 494 74 500 96 528 60 544 0 548Z"/><path fill="#8f1118" d="M10 512 36 498 66 503 40 516Z"/>
+<!-- a few small crystals lead over to the big ones -->
+<g stroke-linejoin="round"><g transform="translate(596 442) scale(.42)"><path fill="url(#body)" d="M40 0 78 46 66 190H14L4 60Z"/><path fill="#ffb01c" d="M40 0 4 60 44 74Z"/><path fill="#ff8e10" d="M40 0 78 46 44 74Z"/><path fill="#ef5c0a" d="M44 74 78 46 66 190H40Z"/><path fill="url(#body)" d="M112 90 134 118 100 192H70L88 112Z"/><path fill="#ffb01c" d="M112 90 88 112 108 124Z"/></g></g>
+<g transform="translate(680 34) scale(.88)">
+<g stroke="#ffbf2c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<g stroke="none"><path fill="url(#body)" d="M415 125 469 258 394 530H330L307 420 326 220Z"/><path fill="#ffb010" d="M326 220 415 125 390 275Z"/><path fill="#ff9c0c" d="M415 125 469 258 390 275Z"/><path fill="#f9790e" d="M390 275 469 258 394 530H340Z"/><path fill="#ee5c0a" d="M328 226 390 275 370 338Z"/></g>
+<path fill="none" d="M415 125 390 275 346 490M326 220 390 275 469 258"/>
+<g stroke="none"><path fill="url(#body)" d="M188 270 267 322 322 500 255 520 175 360Z"/><path fill="#ffb010" d="M188 270 175 360 230 362Z"/><path fill="#ff9410" d="M188 270 267 322 230 362Z"/><path fill="#f7740c" d="M230 362 267 322 322 500 285 500Z"/></g>
+<path fill="none" d="M188 270 230 362 288 490M175 360 230 362 267 322"/>
+<g stroke="none"><path fill="url(#body)" d="M549 363V440L440 535H392L470 392Z"/><path fill="#ffb010" d="M549 363 470 392 487 440Z"/><path fill="#ee5c0a" d="M549 363V440L487 440Z"/><path fill="#f7740c" d="M487 440H549L440 535H410Z"/></g>
+<path fill="none" d="M549 363 487 440 408 530M470 392 487 440H549"/>
+<g stroke="none"><path fill="#ff9a12" d="M140 450 193 462 240 500 225 530 130 520 117 495Z"/><path fill="#f0640c" d="M140 450 150 484 205 492 225 530 130 520Z"/><path fill="#ff9a12" d="M540 500 578 512 560 540H478Z"/><path fill="#f0640c" d="M540 500 530 524 560 540 578 512Z"/></g>
+</g>
+<path fill="#2b030a" d="M212 530C236 446 366 436 408 536 396 566 232 566 212 530Z"/><path fill="#5c0812" d="M222 526C244 456 360 448 398 534 384 556 240 556 222 526Z"/><path fill="#8a1118" d="M256 506C278 474 330 466 356 498 336 508 326 494 306 500S276 512 256 506Z"/>
+<path fill="#ff8a14" d="M425 572 462 561 508 568 470 580Z"/>
+<path fill="#36030d" d="M537 574C556 520 610 512 680 510L780 540 864 520V650H600Z"/><path fill="#8f1118" d="M590 520C596 486 622 452 672 440 650 462 650 490 634 512ZM560 560C580 524 630 514 680 513 650 530 620 552 580 562Z"/>
+</g>
+<path fill="#2b030a" d="M0 600V584c80-16 150-4 230-8s170 14 250 6 190-12 280-2 180 6 260 0 160-14 240-10 130 6 180-2v32Z"/>
+</svg>

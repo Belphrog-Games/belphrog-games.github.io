@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 740" width="1440" height="740">
+<!-- The sunset castle of launch/brand/style.png, widened. The castle group keeps the sheet's own measurements (x4). -->
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0b0b"/><stop offset=".2" stop-color="#2c080c"/><stop offset=".38" stop-color="#660b0e"/><stop offset=".52" stop-color="#b31c12"/><stop offset=".66" stop-color="#e9480f"/><stop offset=".82" stop-color="#ff7408"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#ff9a1c" stop-opacity=".85"/><stop offset=".45" stop-color="#ff7408" stop-opacity=".45"/><stop offset="1" stop-color="#ff5a08" stop-opacity="0"/></radialGradient>
+<linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd272"/><stop offset="1" stop-color="#ffc04a"/></linearGradient>
+<linearGradient id="far" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d2330f"/><stop offset="1" stop-color="#ff6a08"/></linearGradient>
+<linearGradient id="mid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b01a14"/><stop offset="1" stop-color="#ee4a0c"/></linearGradient>
+<linearGradient id="near" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d0c12"/><stop offset="1" stop-color="#4a0610"/></linearGradient>
+<linearGradient id="fore" gradientUnits="userSpaceOnUse" x1="0" y1="630" x2="0" y2="740"><stop offset="0" stop-color="#40040e"/><stop offset="1" stop-color="#2b030a"/></linearGradient>
+</defs>
+<path fill="url(#sky)" d="M0 0H1440V740H0Z"/>
+<g fill="#ffd9a0"><circle cx="742" cy="66" r="2"/><circle cx="826" cy="150" r="1.6"/><circle cx="690" cy="176" r="1.5"/><circle cx="1392" cy="118" r="2"/><circle cx="598" cy="40" r="1.5"/><circle cx="1050" cy="44" r="1.6"/><circle cx="60" cy="52" r="1.6"/><circle cx="318" cy="30" r="1.8"/><circle cx="1214" cy="82" r="1.5"/><circle cx="894" cy="38" r="1.5"/></g>
+<!-- haze -->
+<g fill="#ff5a0c" opacity=".16"><path d="M0 452c120-34 210-10 330-26s180-40 300-22 190 50 330 30 240-60 480-26v120H0Z"/><path d="M0 520c200-40 330 14 520-14s300-50 470-20 270 20 450-22v120H0Z"/></g>
+<ellipse cx="532" cy="486" rx="430" ry="250" fill="url(#glow)"/>
+<circle cx="532" cy="484" r="84" fill="url(#sun)"/>
+<!-- mountains, far to near -->
+<path fill="url(#far)" d="M0 512c46-14 82-44 116-52 30 6 60 44 104 62 60 20 130 30 176 46 60-4 116-26 160-47 18-6 24 4 40 6 50-16 88-50 128-52 44 8 74 50 128 60 60-8 104-66 160-84 40 4 66 48 112 62 60-6 96-40 140-54 60-6 110 30 176 60v240H0Z"/>
+<path fill="url(#mid)" d="M0 560c40-30 74-44 104-44 40 10 78 58 140 84 60 16 130 8 196 14s120-24 180-30 150 20 220-2 130-70 184-76c46 2 84 40 130 52 50 0 90-46 140-60 50-2 90 20 146 48v194H0Z"/>
+<path fill="url(#near)" d="M0 626c50-30 90-66 134-66 40 6 66 50 118 66l60 26v88H0ZM900 740c30-60 110-108 190-112s130 18 190 4 110-52 160-56v164Z"/>
+<!-- castle, bridge and their hill -->
+<g transform="translate(252 375) scale(.55)">
+<path fill="url(#rock2)" fill-rule="evenodd" d="M-260 760C-180 640-90 610 0 580c50-20 70-66 116-80l32 6 50-38v-50l5-4v-14l-11-10 32-56 31 56-9 10v18h360v-46l-10-12 34-60 25 48h43v-78h-10l32-77 25 54h23v-67l-12-8 8-44 16 24 35-107 37 107 18-24 8 44-14 10v83l6 18h30l22-58 37 75-12 8 2 72 7 35 29 13 51 30c70 40 150 60 200 110s90 120 130 200ZM300 760V506a30 30 0 0 1 60 0V760ZM412 760V508a32.5 32.5 0 0 1 65 0V760ZM527 760V506a31 31 0 0 1 62 0V760Z"/>
+<defs><linearGradient id="rock2" gradientUnits="userSpaceOnUse" x1="0" y1="300" x2="0" y2="740"><stop offset="0" stop-color="#2e0108"/><stop offset=".3" stop-color="#36020a"/><stop offset=".62" stop-color="#6a0a10"/><stop offset="1" stop-color="#b51a14"/></linearGradient></defs>
+<g fill="#7c0c12" opacity=".8"><path d="M650 610c6-60 34-104 74-122-10 40 0 80-14 132ZM716 612c30-30 50-110 104-124 30-4 40 20 30 50-10 40-22 70-40 104ZM880 640c4-50 24-96 54-116 12 14 22 26 38 34-30 24-44 60-62 92ZM60 640c30-30 60-70 110-84-20 40-30 60-36 96Z"/></g>
+<g fill="#ff8a14"><path d="M806 213v-20a9 10 0 0 1 18 0v20ZM728 280h14v24h-14ZM653 377h17v28h-17ZM889 320h15v27h-15Z"/><path fill="#ff5a0c" d="M797 344v-30c0-8 6-14 11-17 5 3 11 9 11 17v30Z"/></g>
+</g>
+<!-- the valley and the bushes in front -->
+<path fill="#8f1012" d="M330 740c40-62 78-66 112-46 44 2 86 14 150 46Z"/>
+<path fill="#5d0810" d="M0 676c40-22 82-26 118-6 30-20 74-14 96 14 34-10 74 0 92 24 34-6 62 8 78 32H0ZM560 740c14-34 46-48 74-40 18-30 58-40 92-22 26-28 74-34 108-12v74Z"/>
+<path fill="url(#fore)" d="M0 712c30-18 66-18 92-2 24-16 60-14 82 6 30-10 62-2 80 14 60-8 110 2 170 4 90 2 160 0 214-4 24-26 58-32 86-18 22-32 62-44 98-28 52-28 116-38 190-36 98-8 200-4 280 6 60 4 106 16 148 34v52H0Z"/>
+</svg>
